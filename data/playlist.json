@@ -1,0 +1,53 @@
+{
+  "description": "Internet Radio Stations (HTTP streams for ESP32 compatibility)",
+  "stations": [
+    {
+      "rank": 1,
+      "name": "SomaFM Groove Salad",
+      "stream_url": "http://ice1.somafm.com/groovesalad-128-mp3",
+      "website": "https://somafm.com"
+    },
+    {
+      "rank": 2,
+      "name": "SomaFM Drone Zone",
+      "stream_url": "http://ice1.somafm.com/dronezone-128-mp3",
+      "website": "https://somafm.com"
+    },
+    {
+      "rank": 3,
+      "name": "SomaFM Indie Pop",
+      "stream_url": "http://ice1.somafm.com/indiepop-128-mp3",
+      "website": "https://somafm.com"
+    },
+    {
+      "rank": 4,
+      "name": "SomaFM DEF CON",
+      "stream_url": "http://ice1.somafm.com/defcon-128-mp3",
+      "website": "https://somafm.com"
+    },
+    {
+      "rank": 5,
+      "name": "SomaFM Secret Agent",
+      "stream_url": "http://ice1.somafm.com/secretagent-128-mp3",
+      "website": "https://somafm.com"
+    },
+    {
+      "rank": 6,
+      "name": "Nightride FM",
+      "stream_url": "http://stream.nightride.fm/nightride.m4a",
+      "website": "https://nightride.fm"
+    },
+    {
+      "rank": 7,
+      "name": "Radio Paradise",
+      "stream_url": "http://stream.radioparadise.com/mp3-128",
+      "website": "https://radioparadise.com"
+    },
+    {
+      "rank": 8,
+      "name": "Jazz24",
+      "stream_url": "http://live.wostreaming.net/direct/ppm-jazz24mp3-ibc1",
+      "website": "https://jazz24.org"
+    }
+  ]
+}

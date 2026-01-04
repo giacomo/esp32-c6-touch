@@ -1,0 +1,77 @@
+{
+  "country": "Italy",
+  "description": "Top 10 most popular Italian internet radio streams (with placeholder logo images)",
+  "updated": "2025-01",
+  "stations": [
+    {
+      "rank": 1,
+      "name": "RTL 102.5",
+      "stream_url": "https://streamingv2.shoutcast.com/rtl-1025",
+      "website": "https://www.rtl.it",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=RTL+102.5"
+    },
+    {
+      "rank": 2,
+      "name": "Radio Deejay",
+      "stream_url": "https://radiodeejay-live.streamtheworld.com/RDJ.mp3",
+      "website": "https://www.deejay.it",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=Radio+Deejay"
+    },
+    {
+      "rank": 3,
+      "name": "RDS 100% Grandi Successi",
+      "stream_url": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
+      "website": "https://www.rds.it",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=RDS"
+    },
+    {
+      "rank": 4,
+      "name": "Radio Italia Solo Musica Italiana",
+      "stream_url": "https://radioitaliasmi.akamaized.net/hls/live/2093120/Radioitalia/master.m3u8",
+      "website": "https://www.radioitalia.it",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=Radio+Italia"
+    },
+    {
+      "rank": 5,
+      "name": "Radio Zeta",
+      "stream_url": "https://streamingv2.shoutcast.com/radiozeta",
+      "website": "https://www.radiozeta.it",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=Radio+Zeta"
+    },
+    {
+      "rank": 6,
+      "name": "Virgin Radio Italia",
+      "stream_url": "https://icecast.unitedradio.it/Virgin.mp3",
+      "website": "https://www.virginradio.it",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=Virgin+Radio"
+    },
+    {
+      "rank": 7,
+      "name": "Radio Kiss Kiss",
+      "stream_url": "https://icecast.kisskissradio.it/kisskiss.mp3",
+      "website": "https://www.kisskiss.it",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=Kiss+Kiss"
+    },
+    {
+      "rank": 8,
+      "name": "m2o",
+      "stream_url": "https://radiom2o-live.streamtheworld.com/m2o.mp3",
+      "website": "https://www.m2o.it",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=m2o"
+    },
+    {
+      "rank": 9,
+      "name": "Radio 105",
+      "stream_url": "https://icecast.unitedradio.it/Radio105.mp3",
+      "website": "https://www.105.net",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=Radio+105"
+    },
+    {
+      "rank": 10,
+      "name": "Rai Radio 1",
+      "stream_url": "https://icestreaming.rai.it/1.mp3",
+      "website": "https://www.raiplaysound.it/radio1",
+      "logo": "https://dummyimage.com/512x512/cccccc/000000.png&text=Rai+Radio+1"
+    }
+  ]
+}
